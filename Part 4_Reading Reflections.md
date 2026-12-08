@@ -180,7 +180,7 @@ Strong code review comments usually:
    - Reviews should improve code and strengthen team relationships
 
 ### Sample Comments
-In this section, we focus on the **voice** of the comments. Here w provide some sample code review comments, evaluate the voice and how appropriate it is (or is not), and then provide a possible rewrite. 
+In this section, we focus on the **voice** of the comments. Here we provide some sample code review comments, evaluate the voice and how appropriate it is (or is not), and then provide a possible rewrite. 
 
 **"This code looks like it was written by an utter beginner. It's riddled with spaghetti code and deserves a total rewrite."**  
 * **Bad**: Attacks the developer rather than discussing the code. Uses insulting language and provides no actionable guidance.  
